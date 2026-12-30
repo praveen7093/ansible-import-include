@@ -1,6 +1,6 @@
 - name : call common role
-  #inclue_role
-  import_role:
+  inclue_role:
+  #import_role:
     name: common
   when: OS == "Redhat"
     
