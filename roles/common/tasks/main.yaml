@@ -4,7 +4,7 @@
 
 - name: msg2
   debug:
-    msg : "hi from msg2"
+    msg : "hi from msg2 {{ item }}"
   tags:
   - hi
 

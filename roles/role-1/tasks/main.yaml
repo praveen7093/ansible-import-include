@@ -5,4 +5,7 @@
   when: OS == "Redhat"
   tags:
   - hi
+  loops:
+  - ramesh
+  - suresh
     
